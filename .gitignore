@@ -1,0 +1,17 @@
+Data Files (Privacy & Size Protection)
+
+heartrate_seconds_merged.csv
+*.csv
+*.zip
+
+
+Python & Jupyter Junk
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+Virtual Environments
+venv/
+env/
+.env
