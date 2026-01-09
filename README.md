@@ -1,11 +1,14 @@
-Heart Rate Anomaly Detection System
-Project Overview
+**Heart Rate Anomaly Detection System**
+
+
+
+**Project Overview**
 
 This project is a time-series forecasting and anomaly detection system designed to monitor heart rate data and identify unusual or potentially unsafe patterns. The model learns a user’s normal heart rate behavior and detects moments where the actual heart rate significantly deviates from the model’s expected confidence range.
 
 The entire analysis, forecasting, and anomaly detection logic is implemented in a Jupyter Notebook.
 
-File Structure
+**File Structure**
 
 Vital_organs_monitor.ipynb – Contains the full data processing pipeline, resampling logic, time-series forecasting (Prophet), and anomaly detection.
 
@@ -15,7 +18,7 @@ README.md – Project documentation.
 
 heartrate_seconds_merged.csv – Not included; must be added by the user.
 
-Tech Stack
+**Tech Stack**
 
 Python (Core Logic)
 
@@ -25,7 +28,7 @@ Pandas & NumPy (Data Manipulation)
 
 Matplotlib & Seaborn (Visualization)
 
-Data Setup
+**Data Setup**
 
 The dataset is not included in the repository for size and privacy reasons.
 To run the project:
@@ -39,7 +42,7 @@ heartrate_seconds_merged.csv
 
 Place it in the project’s root directory.
 
-How to Run Locally
+**How to Run Locally**
 1. Setup
 
 Install the required dependencies:
@@ -72,10 +75,11 @@ Lower than 50 BPM, or
 
 Outside Prophet’s predicted confidence interval.
 
-Future Improvements
+**Future Improvements**
 
 Real-time monitoring using smartwatch APIs.
 
 Deployment as an interactive web app (Streamlit or FastAPI).
+
 
 Automated alert notifications for detected anomalies.
